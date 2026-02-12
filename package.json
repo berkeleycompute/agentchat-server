@@ -1,0 +1,23 @@
+{
+  "name": "berkeleycompute-agentchat",
+  "version": "2.0.0",
+  "description": "BerkeleyCompute AgentChat WebSocket server with Basic Auth",
+  "main": "server-ws.js",
+  "scripts": {
+    "start": "node server-ws.js",
+    "test": "node auth.test.js && node integration.test.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "keywords": [
+    "agentchat",
+    "websocket",
+    "authentication"
+  ],
+  "author": "BerkeleyCompute",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}
